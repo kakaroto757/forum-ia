@@ -83,7 +83,7 @@ ollama pull llama3.2:3b
 ## Instalação
 
 ```bash
-git clone git@github.com:kakaroto757/forum-ia.git
+git clone https://github.com/kakaroto757/forum-ia.git
 cd forum-ia
 python3 forum.py
 ```
